@@ -5,7 +5,7 @@
 <h2 align="center">Oi, eu sou o Wilgner 👋</h2>
 
 <p align="center">
-  Ajudo pequenos negócios a serem encontrados e a vender mais com tecnologia.<br>
+  Ajudo negócios locais a serem encontrados e a vender mais com tecnologia.<br>
   📍 Itaúna/MG · atendo todo o Brasil
 </p>
 
